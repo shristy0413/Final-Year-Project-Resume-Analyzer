@@ -1,4 +1,4 @@
-# resume-analyzer
+# Final-Year-Project-Resume-Analyzer
 
 Full-stack resume analysis and job matching application.
 
